@@ -3,7 +3,7 @@
 
 package:
   name: r-tsibble
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 60a7e2fd99dd4ada3334573991c3e16dff597ed72c53d5b584ee4e71ae1b49ef
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
